@@ -1,0 +1,10 @@
+{
+  "name": "Study Space · Year 1 Engineering",
+  "short_name": "Study Space",
+  "description": "Summaries, curated YouTube video lessons, and progressive quizzes for Year 1 Engineering.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#2563eb"
+}
